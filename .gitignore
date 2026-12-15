@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+venv/
+.venv/
+.env
+.DS_Store
+.claude/
+# outputs written by the notebook when it is re-run
+results/*.pdf
+results/rebalances_*.csv
+results/prediction_errors_*.csv
